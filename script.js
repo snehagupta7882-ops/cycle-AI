@@ -17,7 +17,7 @@ hamburger.addEventListener("click", () => {
   hamburger.classList.toggle("active");
 });
 
-// Close nav when a link is clicked
+// Close nav when a link is clicked 
 navLinks.querySelectorAll("a").forEach(link => {
   link.addEventListener("click", (e) => {
     navLinks.classList.remove("open");
@@ -63,7 +63,7 @@ function showSection(sectionId) {
     s.classList.remove("show");
   });
   
-  // Show target section
+  // Show target section 
   const target = document.getElementById(sectionId);
   if (target) {
     target.classList.add("show");
